@@ -1,0 +1,698 @@
+{
+  "count": 99,
+  "items": [
+    {
+      "id": "a01",
+      "title": "Boom Bap律动一",
+      "genre": "Boom Bap",
+      "bpm": 92,
+      "src": "audio/asset-01.mp3"
+    },
+    {
+      "id": "a02",
+      "title": "Boom Bap律动二",
+      "genre": "Boom Bap",
+      "bpm": 90,
+      "src": "audio/asset-02.mp3"
+    },
+    {
+      "id": "a03",
+      "title": "爵士电光",
+      "genre": "爵士",
+      "bpm": 88,
+      "src": "audio/asset-03.mp3"
+    },
+    {
+      "id": "a04",
+      "title": "R&B律动",
+      "genre": "R&B",
+      "bpm": 86,
+      "src": "audio/asset-04.mp3"
+    },
+    {
+      "id": "a05",
+      "title": "间谍行动",
+      "genre": "Spy",
+      "bpm": 74,
+      "src": "audio/asset-05.mp3"
+    },
+    {
+      "id": "a06",
+      "title": "陷阱律动",
+      "genre": "Trap",
+      "bpm": 140,
+      "src": "audio/asset-06.mp3"
+    },
+    {
+      "id": "a07",
+      "title": "豫剧唢呐梆子板胡",
+      "genre": "戏曲",
+      "bpm": 100,
+      "src": "audio/asset-07.mp3"
+    },
+    {
+      "id": "a08",
+      "title": "京剧锣鼓京胡月琴",
+      "genre": "戏曲",
+      "bpm": 120,
+      "src": "audio/asset-08.mp3"
+    },
+    {
+      "id": "a09",
+      "title": "意大利西部口哨弦乐",
+      "genre": "西部",
+      "bpm": 80,
+      "src": "audio/asset-09.mp3"
+    },
+    {
+      "id": "a10",
+      "title": "爵士三重奏电钢琴",
+      "genre": "爵士",
+      "bpm": 80,
+      "src": "audio/asset-10.mp3"
+    },
+    {
+      "id": "a11",
+      "title": "西海岸G-funk",
+      "genre": "西海岸",
+      "bpm": 90,
+      "src": "audio/asset-11.mp3"
+    },
+    {
+      "id": "a12",
+      "title": "BoomBap鼓组黑胶",
+      "genre": "Boom Bap",
+      "bpm": 90,
+      "src": "audio/asset-12.mp3"
+    },
+    {
+      "id": "a13",
+      "title": "灵魂乐钢琴风琴",
+      "genre": "灵魂乐",
+      "bpm": 80,
+      "src": "audio/asset-13.mp3"
+    },
+    {
+      "id": "a14",
+      "title": "民谣木吉他口琴",
+      "genre": "民谣",
+      "bpm": 80,
+      "src": "audio/asset-14.mp3"
+    },
+    {
+      "id": "a15",
+      "title": "电子合成器琶音",
+      "genre": "电子",
+      "bpm": 120,
+      "src": "audio/asset-15.mp3"
+    },
+    {
+      "id": "a16",
+      "title": "昆曲曲笛三弦",
+      "genre": "戏曲",
+      "bpm": 60,
+      "src": "audio/asset-16.mp3"
+    },
+    {
+      "id": "a17",
+      "title": "二胡扬琴",
+      "genre": "民乐",
+      "bpm": 80,
+      "src": "audio/asset-17.mp3"
+    },
+    {
+      "id": "a18",
+      "title": "古筝洞箫",
+      "genre": "民乐",
+      "bpm": 80,
+      "src": "audio/asset-18.mp3"
+    },
+    {
+      "id": "a19",
+      "title": "琵琶",
+      "genre": "民乐",
+      "bpm": 133,
+      "src": "audio/asset-19.mp3"
+    },
+    {
+      "id": "a21",
+      "title": "新疆手鼓",
+      "genre": "世界采样",
+      "bpm": 87,
+      "src": "audio/asset-21.mp3"
+    },
+    {
+      "id": "a22",
+      "title": "爵士大乐队",
+      "genre": "爵士",
+      "bpm": 84,
+      "src": "audio/asset-22.mp3"
+    },
+    {
+      "id": "a23",
+      "title": "比波普",
+      "genre": "爵士",
+      "bpm": 93,
+      "src": "audio/asset-23.mp3"
+    },
+    {
+      "id": "a24",
+      "title": "冷爵士",
+      "genre": "爵士",
+      "bpm": 102,
+      "src": "audio/asset-24.mp3"
+    },
+    {
+      "id": "a25",
+      "title": "波萨诺瓦",
+      "genre": "爵士",
+      "bpm": 110,
+      "src": "audio/asset-25.mp3"
+    },
+    {
+      "id": "a26",
+      "title": "雷鬼",
+      "genre": "雷鬼",
+      "bpm": 81,
+      "src": "audio/asset-26.mp3"
+    },
+    {
+      "id": "a27",
+      "title": "迪斯科弦乐",
+      "genre": "迪斯科",
+      "bpm": 117,
+      "src": "audio/asset-27.mp3"
+    },
+    {
+      "id": "a28",
+      "title": "孟菲斯灵魂",
+      "genre": "灵魂乐",
+      "bpm": 92,
+      "src": "audio/asset-28.mp3"
+    },
+    {
+      "id": "a29",
+      "title": "电影配乐弦乐圆号",
+      "genre": "电影",
+      "bpm": 112,
+      "src": "audio/asset-29.mp3"
+    },
+    {
+      "id": "a30",
+      "title": "西部乡村班卓琴",
+      "genre": "西部",
+      "bpm": 123,
+      "src": "audio/asset-30.mp3"
+    },
+    {
+      "id": "a31",
+      "title": "蓝调口琴滑棒吉他",
+      "genre": "蓝调",
+      "bpm": 108,
+      "src": "audio/asset-31.mp3"
+    },
+    {
+      "id": "a32",
+      "title": "福音哈蒙德风琴",
+      "genre": "福音",
+      "bpm": 108,
+      "src": "audio/asset-32.mp3"
+    },
+    {
+      "id": "a33",
+      "title": "R&B电钢琴贝斯",
+      "genre": "R&B",
+      "bpm": 89,
+      "src": "audio/asset-33.mp3"
+    },
+    {
+      "id": "a34",
+      "title": "英国车库",
+      "genre": "电子",
+      "bpm": 129,
+      "src": "audio/asset-34.mp3"
+    },
+    {
+      "id": "a35",
+      "title": "老派电音",
+      "genre": "电子",
+      "bpm": 96,
+      "src": "audio/asset-35.mp3"
+    },
+    {
+      "id": "a36",
+      "title": "非洲打击乐",
+      "genre": "世界采样",
+      "bpm": 106,
+      "src": "audio/asset-36.mp3"
+    },
+    {
+      "id": "a37",
+      "title": "印度塔布拉",
+      "genre": "世界采样",
+      "bpm": 99,
+      "src": "audio/asset-37.mp3"
+    },
+    {
+      "id": "a38",
+      "title": "日本尺八",
+      "genre": "世界采样",
+      "bpm": 58,
+      "src": "audio/asset-38.mp3"
+    },
+    {
+      "id": "a39",
+      "title": "韩国伽倻琴",
+      "genre": "世界采样",
+      "bpm": 102,
+      "src": "audio/asset-39.mp3"
+    },
+    {
+      "id": "a40",
+      "title": "俄罗斯巴拉莱卡",
+      "genre": "世界采样",
+      "bpm": 127,
+      "src": "audio/asset-40.mp3"
+    },
+    {
+      "id": "a41",
+      "title": "中东乌德琴",
+      "genre": "世界采样",
+      "bpm": 99,
+      "src": "audio/asset-41.mp3"
+    },
+    {
+      "id": "a42",
+      "title": "安第斯排箫",
+      "genre": "世界采样",
+      "bpm": 127,
+      "src": "audio/asset-42.mp3"
+    },
+    {
+      "id": "a43",
+      "title": "秦腔板胡梆子",
+      "genre": "戏曲",
+      "bpm": 100,
+      "src": "audio/asset-43.mp3"
+    },
+    {
+      "id": "a44",
+      "title": "越剧笛子琵琶",
+      "genre": "戏曲",
+      "bpm": 80,
+      "src": "audio/asset-44.mp3"
+    },
+    {
+      "id": "a45",
+      "title": "评弹三弦琵琶",
+      "genre": "戏曲",
+      "bpm": 80,
+      "src": "audio/asset-45.mp3"
+    },
+    {
+      "id": "a46",
+      "title": "潮州筝椰胡",
+      "genre": "民乐",
+      "bpm": 60,
+      "src": "audio/asset-46.mp3"
+    },
+    {
+      "id": "a47",
+      "title": "爵士风琴三重奏",
+      "genre": "爵士",
+      "bpm": 100,
+      "src": "audio/asset-47.mp3"
+    },
+    {
+      "id": "a48",
+      "title": "摇摆大乐队萨克斯",
+      "genre": "爵士",
+      "bpm": 120,
+      "src": "audio/asset-48.mp3"
+    },
+    {
+      "id": "a49",
+      "title": "阿弗罗节拍吉他铜管",
+      "genre": "世界采样",
+      "bpm": 100,
+      "src": "audio/asset-49.mp3"
+    },
+    {
+      "id": "a50",
+      "title": "探戈手风琴小提琴",
+      "genre": "世界采样",
+      "bpm": 123,
+      "src": "audio/asset-50.mp3"
+    },
+    {
+      "id": "a51",
+      "title": "吉普赛爵士",
+      "genre": "爵士",
+      "bpm": 161,
+      "src": "audio/asset-51.mp3"
+    },
+    {
+      "id": "a52",
+      "title": "冲浪摇滚",
+      "genre": "摇滚",
+      "bpm": 161,
+      "src": "audio/asset-52.mp3"
+    },
+    {
+      "id": "a53",
+      "title": "车库摇滚",
+      "genre": "摇滚",
+      "bpm": 123,
+      "src": "audio/asset-53.mp3"
+    },
+    {
+      "id": "a54",
+      "title": "迷幻摇滚西塔琴",
+      "genre": "摇滚",
+      "bpm": 112,
+      "src": "audio/asset-54.mp3"
+    },
+    {
+      "id": "a55",
+      "title": "工业电子",
+      "genre": "电子",
+      "bpm": 99,
+      "src": "audio/asset-55.mp3"
+    },
+    {
+      "id": "a56",
+      "title": "碎拍电子",
+      "genre": "电子",
+      "bpm": 123,
+      "src": "audio/asset-56.mp3"
+    },
+    {
+      "id": "a57",
+      "title": "极简科技",
+      "genre": "电子",
+      "bpm": 118,
+      "src": "audio/asset-57.mp3"
+    },
+    {
+      "id": "a58",
+      "title": "史诗铜管合唱垫",
+      "genre": "电影",
+      "bpm": 103,
+      "src": "audio/asset-58.mp3"
+    },
+    {
+      "id": "a59",
+      "title": "西部口琴木吉他",
+      "genre": "西部",
+      "bpm": 118,
+      "src": "audio/asset-59.mp3"
+    },
+    {
+      "id": "a60",
+      "title": "爵士长笛电钢琴",
+      "genre": "爵士",
+      "bpm": 108,
+      "src": "audio/asset-60.mp3"
+    },
+    {
+      "id": "a61",
+      "title": "黄梅戏笛子二胡",
+      "genre": "戏曲",
+      "bpm": 86,
+      "src": "audio/asset-61.mp3"
+    },
+    {
+      "id": "a62",
+      "title": "川剧锣鼓唢呐",
+      "genre": "戏曲",
+      "bpm": 132,
+      "src": "audio/asset-62.mp3"
+    },
+    {
+      "id": "a63",
+      "title": "粤剧高胡扬琴",
+      "genre": "戏曲",
+      "bpm": 74,
+      "src": "audio/asset-63.mp3"
+    },
+    {
+      "id": "a64",
+      "title": "傣族葫芦丝象脚鼓",
+      "genre": "民乐",
+      "bpm": 88,
+      "src": "audio/asset-64.mp3"
+    },
+    {
+      "id": "a65",
+      "title": "蒙古马头琴手鼓",
+      "genre": "世界采样",
+      "bpm": 68,
+      "src": "audio/asset-65.mp3"
+    },
+    {
+      "id": "a66",
+      "title": "维吾尔都塔尔热瓦普",
+      "genre": "世界采样",
+      "bpm": 96,
+      "src": "audio/asset-66.mp3"
+    },
+    {
+      "id": "a67",
+      "title": "藏族扎木念筒钦",
+      "genre": "世界采样",
+      "bpm": 76,
+      "src": "audio/asset-67.mp3"
+    },
+    {
+      "id": "a68",
+      "title": "苗族芦笙",
+      "genre": "世界采样",
+      "bpm": 104,
+      "src": "audio/asset-68.mp3"
+    },
+    {
+      "id": "a69",
+      "title": "硬波普小号钢琴",
+      "genre": "爵士",
+      "bpm": 138,
+      "src": "audio/asset-69.mp3"
+    },
+    {
+      "id": "a70",
+      "title": "芝加哥电蓝调",
+      "genre": "蓝调",
+      "bpm": 94,
+      "src": "audio/asset-70.mp3"
+    },
+    {
+      "id": "a71",
+      "title": "配音雷鬼回声吉他",
+      "genre": "雷鬼",
+      "bpm": 72,
+      "src": "audio/asset-71.mp3"
+    },
+    {
+      "id": "a72",
+      "title": "朋克摇滚失真吉他",
+      "genre": "摇滚",
+      "bpm": 172,
+      "src": "audio/asset-72.mp3"
+    },
+    {
+      "id": "a73",
+      "title": "悬疑弦乐拨奏木管",
+      "genre": "电影",
+      "bpm": 66,
+      "src": "audio/asset-73.mp3"
+    },
+    {
+      "id": "a74",
+      "title": "阿巴拉契亚班卓提琴",
+      "genre": "民谣",
+      "bpm": 128,
+      "src": "audio/asset-74.mp3"
+    },
+    {
+      "id": "a75",
+      "title": "吕剧坠琴扬琴",
+      "genre": "戏曲",
+      "bpm": 78,
+      "src": "audio/asset-75.mp3"
+    },
+    {
+      "id": "a76",
+      "title": "希腊布祖基",
+      "genre": "世界采样",
+      "bpm": 116,
+      "src": "audio/asset-76.mp3"
+    },
+    {
+      "id": "a77",
+      "title": "新奥尔良铜管",
+      "genre": "爵士",
+      "bpm": 96,
+      "src": "audio/asset-77.mp3"
+    },
+    {
+      "id": "a78",
+      "title": "北方灵魂铜管",
+      "genre": "灵魂乐",
+      "bpm": 118,
+      "src": "audio/asset-78.mp3"
+    },
+    {
+      "id": "a79",
+      "title": "凯尔特竖琴提琴",
+      "genre": "民谣",
+      "bpm": 92,
+      "src": "audio/asset-79.mp3"
+    },
+    {
+      "id": "a80",
+      "title": "德州蓝调",
+      "genre": "蓝调",
+      "bpm": 112,
+      "src": "audio/asset-80.mp3"
+    },
+    {
+      "id": "a81",
+      "title": "晋剧呼胡四股弦",
+      "genre": "戏曲",
+      "bpm": 112,
+      "src": "audio/asset-81.mp3"
+    },
+    {
+      "id": "a82",
+      "title": "侗族牛腿琴竹笛",
+      "genre": "民乐",
+      "bpm": 82,
+      "src": "audio/asset-82.mp3"
+    },
+    {
+      "id": "a83",
+      "title": "土耳其巴格拉玛达尔布卡",
+      "genre": "世界采样",
+      "bpm": 118,
+      "src": "audio/asset-83.mp3"
+    },
+    {
+      "id": "a84",
+      "title": "瑶族长鼓唢呐",
+      "genre": "民乐",
+      "bpm": 124,
+      "src": "audio/asset-84.mp3"
+    },
+    {
+      "id": "a85",
+      "title": "Boom Bap尘土钢琴切分鼓",
+      "genre": "Boom Bap",
+      "bpm": 86,
+      "src": "audio/asset-85.mp3"
+    },
+    {
+      "id": "a86",
+      "title": "Boom Bap弦乐拨奏黑胶",
+      "genre": "Boom Bap",
+      "bpm": 84,
+      "src": "audio/asset-86.mp3"
+    },
+    {
+      "id": "a87",
+      "title": "西海岸talkbox合成贝斯",
+      "genre": "西海岸",
+      "bpm": 96,
+      "src": "audio/asset-87.mp3"
+    },
+    {
+      "id": "a88",
+      "title": "西海岸低音合成器滑音",
+      "genre": "西海岸",
+      "bpm": 102,
+      "src": "audio/asset-88.mp3"
+    },
+    {
+      "id": "a89",
+      "title": "爵士鼓刷行走贝斯",
+      "genre": "爵士",
+      "bpm": 128,
+      "src": "audio/asset-89.mp3"
+    },
+    {
+      "id": "a90",
+      "title": "爵士鼓breakbeat切碎钢琴",
+      "genre": "爵士",
+      "bpm": 104,
+      "src": "audio/asset-90.mp3"
+    },
+    {
+      "id": "a91",
+      "title": "小号scat式短句鼓break",
+      "genre": "爵士",
+      "bpm": 100,
+      "src": "audio/asset-91.mp3"
+    },
+    {
+      "id": "a92",
+      "title": "早期爵士钢琴break停顿",
+      "genre": "爵士",
+      "bpm": 108,
+      "src": "audio/asset-92.mp3"
+    },
+    {
+      "id": "a93",
+      "title": "数板念白节奏梆子板鼓",
+      "genre": "戏曲",
+      "bpm": 90,
+      "src": "audio/asset-93.mp3"
+    },
+    {
+      "id": "a94",
+      "title": "四通鼓计数快板京胡单点",
+      "genre": "戏曲",
+      "bpm": 94,
+      "src": "audio/asset-94.mp3"
+    },
+    {
+      "id": "a95",
+      "title": "底特律摩城铜管",
+      "genre": "灵魂乐",
+      "bpm": 120,
+      "src": "audio/asset-95.mp3"
+    },
+    {
+      "id": "a96",
+      "title": "费城灵魂弦乐",
+      "genre": "灵魂乐",
+      "bpm": 110,
+      "src": "audio/asset-96.mp3"
+    },
+    {
+      "id": "a97",
+      "title": "日本城市流行电钢琴",
+      "genre": "电子",
+      "bpm": 105,
+      "src": "audio/asset-97.mp3"
+    },
+    {
+      "id": "a98",
+      "title": "牙买加dub贝斯回声",
+      "genre": "雷鬼",
+      "bpm": 70,
+      "src": "audio/asset-98.mp3"
+    },
+    {
+      "id": "a99",
+      "title": "美国乡村摇滚电吉他",
+      "genre": "摇滚",
+      "bpm": 132,
+      "src": "audio/asset-99.mp3"
+    },
+    {
+      "id": "a100",
+      "title": "爱尔兰布祖基提琴",
+      "genre": "世界采样",
+      "bpm": 114,
+      "src": "audio/asset-100.mp3"
+    }
+  ]
+}

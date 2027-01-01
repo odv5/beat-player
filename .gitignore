@@ -1,0 +1,6 @@
+node_modules/
+audio/
+cloudflare/audio/
+*.mp3
+*.wav
+.env*

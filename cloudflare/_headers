@@ -1,0 +1,7 @@
+/audio/*
+  Content-Disposition: inline
+  Cache-Control: public, max-age=86400
+  X-Content-Type-Options: nosniff
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
